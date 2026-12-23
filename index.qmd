@@ -21,10 +21,24 @@ We foster a **collaborative and curiosity-driven research environment** where re
 ## News
 
 ::: {.news-item}
-![](images/news/lab-launch.jpg){width=220px}
+![](images/news/lab_photo.jpg){width=260px}
 
-**January 2027**  
+**November 2026**  
 The Interfacial Electrochemical Engineering Lab officially launches at Westlake University.
+:::
+
+::: {.news-item}
+![](images/news/talk_ChongqingU_Nov2026.jpg){width=350px}
+
+**November 2026**  
+Prof.Li gave a talk on "Electrolyte Design and Interfacial Chemistry Regulation for Magnesium Metal Batteries" at Chongqing University.
+:::
+
+::: {.news-item}
+![](images/news/talk_EIT_Dec2026.png){width=420px}
+
+**December 2026**  
+Prof.Li delivered a lecture entitled “Electrolyte Engineering and Interfacial Chemistry Control in Magnesium Metal Batteries” at the Eastern Institute of Technology.
 :::
 
 ## Photos
