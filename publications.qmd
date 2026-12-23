@@ -7,9 +7,15 @@ editor: visual
 
 †: equal contribution; 📧: corresponding author; [🏆]{.highly-cited-icon}: ESI highly cited paper
 
-### 2027
+### 2026
 
-- To be updated
+:::: pub-item
+<a href="publications/AfterJoiningWestlake/CM_Fluorination.pdf" target="_blank"> <img src="publications/AfterJoiningWestlake/CM_Fluorination.png" class="pub-cover"/> </a>
+
+::: pub-text
+Yu Chen, Xiaochen Yang, Hao Qiu, Raynald Giovine, Shilong Wang, Yinghui Li, Shuoyan Xiong, KyuJung Jun, Chaochao Dun, Chang Li, Jeffrey J. Urban, Gerbrand Ceder📧 <br> *Fluorination‑Enhanced Ionic Conductivity in Cost‑Effective Halide Solid Electrolytes* <br> **Chem. Mater.** 2026, [DOI: 10.1021/acs.chemmater.6c00942](https://pubs.acs.org/doi/10.1021/acs.chemmater.6c00942)
+:::
+::::
 
 ### Before joining Westlake
 
