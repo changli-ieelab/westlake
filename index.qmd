@@ -21,7 +21,7 @@ We foster a **collaborative and curiosity-driven research environment** where re
 ## News
 
 ::: {.news-item}
-![](images/news/lab_photo.jpg){width=240px}
+![](images/news/lab_photo.jpg){width=200px}
 
 **November 2026**  
 The Interfacial Electrochemical Engineering Lab officially launches at Westlake University.

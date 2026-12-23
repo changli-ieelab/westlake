@@ -164,7 +164,7 @@ toc: true
 - **Joined**: Nov 2026 (RA); Aug 2027 (Ph.D. student)
 - **Education**: 
   - Ph.D. student (2024-2025, University of California, Riverside) 
-  - B.Eng. in Environmental Engineering (2024, Lübeck University of Applied Sciences)
+  - B.Sc. in Environmental Engineering (2024, Lübeck University of Applied Sciences)
   - B.Eng. in Chemical Engineering and Technology (2024, East China University of Science and Technology)
 - **Research Interests**: 
   - Design membranless electrochemical carbon capture 
@@ -193,44 +193,6 @@ toc: true
 
 
 ## Research Assistants
-
-
-:::::: team-grid
-
-::: team-photo
-![](images/Team/Ziao_Wang.jpg){width="220px"}
-:::
-
-::::: team-info
-
-::: team-background
-### Ziao Wang
-- **Joined**: Nov 2026 (RA); Aug 2027 (Ph.D. student)
-- **Education**: 
-  - Ph.D. student (2024-2025, University of California, Riverside) 
-  - B.Eng. in Environmental Engineering (2024, Lübeck University of Applied Sciences)
-  - B.Eng. in Chemical Engineering and Technology (2024, East China University of Science and Technology)
-- **Research Interests**: 
-  - Design membranless electrochemical carbon capture 
-  - Develop high-throughput characterization techniques
-:::
-
-::: team-links
-### Links
-::: link-row
-<span>📧 [wangziao@westlake.edu.cn](mailto:wangziao@westlake.edu.cn){.email}</span>
-:::
-:::
-
-:::::
-
-::::::
-
-
-
-
-
-
 
 :::::: team-grid
 
